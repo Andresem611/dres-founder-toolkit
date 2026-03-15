@@ -1,0 +1,12 @@
+{
+  "name": "dres-founder-toolkit",
+  "version": "1.0.0",
+  "description": "Opinionated YC-flavored toolkit for early-stage founders. Pressure-test ideas, size markets, prioritize features, and think like PG, Chesky, Horowitz, and Seibel.",
+  "author": {
+    "name": "Andres Martinez",
+    "url": "https://github.com/Andresem611"
+  },
+  "repository": "https://github.com/Andresem611/dres-claude-skills",
+  "license": "MIT",
+  "keywords": ["startup", "founder", "yc", "product-strategy", "fundraising", "market-research"]
+}
