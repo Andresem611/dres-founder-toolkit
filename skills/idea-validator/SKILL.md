@@ -294,16 +294,20 @@ IDEA SCORECARD
 
 INTERPRETATION:
 40-50: Strong signal. Start building the 90/10 version this week.
-30-39: Promising but gaps. Address weakest gate before building.
-20-29: Significant concerns. Talk to 10 more potential users.
-< 20:  Kill it. Find a better problem.
+30-39: Promising but gaps. → HAND OFF TO COACHING MODE
+20-29: Significant concerns. → HAND OFF TO COACHING MODE
+< 20:  Kill it or pivot. → HAND OFF TO PIVOT MODE
 ```
 
 ---
 
-## After Validation: First 30 Days
+## After Scoring: Route to Next Step
 
-If the idea passes (30+), here's your playbook:
+**Do not just print the score and stop.** Based on the result, route the founder to the right next step.
+
+### Score 40-50: Strong Signal → Action Plan
+
+Skip coaching. Produce a 2-week action plan immediately:
 
 ```
 WEEK 1: Talk to 10 potential users (Mom Test questions)
@@ -319,6 +323,41 @@ without you asking them to?
 If yes → You might have something. Keep going.
 If no  → Talk to the users who didn't return. Why not?
 ```
+
+### Score 20-39: Has Potential → Coaching Mode
+
+The idea has legs but specific gates are weak. Hand off to the `founder-frameworks` skill in **coaching mode**.
+
+Tell the founder:
+```
+Your idea scored [X]/50. That's [promising but not ready / has real gaps].
+
+Weakest gates:
+- [Gate name]: [score]/10 — [one-sentence why]
+- [Gate name]: [score]/10 — [one-sentence why]
+
+Let's strengthen these. I'm going to walk you through some exercises
+the best founders use to pressure-test exactly these weak spots.
+```
+
+Then invoke the founder-frameworks skill, passing:
+1. Which gates scored below 7
+2. The founder's answers from the scoring phase (so they don't repeat themselves)
+3. Whether the mode is STRENGTHEN (improve this idea) or PIVOT (explore alternatives)
+
+### Score < 20: Fundamentally Weak → Pivot Mode
+
+The idea as stated probably won't work. But the problem space might still be interesting.
+
+Tell the founder:
+```
+Honest take: this idea scored [X]/50. The core issue is [biggest weakness].
+
+But here's what I noticed — [something interesting from their answers].
+Want to explore alternative angles on this problem space?
+```
+
+Then invoke founder-frameworks in **pivot mode**, which helps brainstorm alternative approaches to the same underlying problem using constraint removal and analogous inspiration.
 
 ---
 
